@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Koem Chantrea | Web Developer Intern</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <span class="logo">Koem Chantrea</span>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+        <button id="themeBtn" type="button" aria-label="Change color theme">Dark mode</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="hero">
+      <p class="small-label">Software Development student, Norton University</p>
+      <h1>Hello, I am <span class="accent">Koem Chantrea</span>.</h1>
+      <p class="lead">I am learning to build websites with HTML, CSS and JavaScript.
+        I am applying for the Web Developer Intern position.</p>
+      <a class="button" href="#contact">Contact me</a>
+    </section>
+
+    <section id="about">
+      <h2>About me</h2>
+      <p>I am a Year 4 student in Software Development. I worked in customer service
+        and as an assistant teacher, so I can work with a team, communicate clearly
+        and learn new things quickly.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="filters">
+        <button class="filter active" data-filter="all" type="button">All</button>
+        <button class="filter" data-filter="web" type="button">Web</button>
+        <button class="filter" data-filter="office" type="button">Office</button>
+        <button class="filter" data-filter="people" type="button">Teamwork</button>
+      </div>
+      <div class="cards">
+        <div class="card" data-type="web"><h3>HTML</h3><p>Page structure</p></div>
+        <div class="card" data-type="web"><h3>CSS</h3><p>Colors, layout and phone screens</p></div>
+        <div class="card" data-type="web"><h3>JavaScript</h3><p>Buttons and simple interaction</p></div>
+        <div class="card" data-type="office"><h3>Microsoft Office</h3><p>Word, Excel, PowerPoint</p></div>
+        <div class="card" data-type="office"><h3>Google Drive</h3><p>File management and sharing</p></div>
+        <div class="card" data-type="people"><h3>Communication</h3><p>Clear and polite with people</p></div>
+        <div class="card" data-type="people"><h3>Teamwork</h3><p>Coordinating daily work</p></div>
+        <div class="card" data-type="people"><h3>Time management</h3><p>Finishing tasks on time</p></div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <ul class="timeline">
+        <li><strong>One Park Restaurant</strong> <span>2023 to 2026</span>
+          <p>Customer service: sales reports, stock records and POS orders.</p></li>
+        <li><strong>AIS School</strong> <span>2022 to 2023</span>
+          <p>Assistant teacher: prepared materials and supported students.</p></li>
+        <li><strong>Norton University</strong> <span>2023 to present</span>
+          <p>Bachelor's degree in Software Development.</p></li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: <strong id="email">treac1259@gmail.com</strong></p>
+      <p>Telegram: 093 79 70 46</p>
+      <button class="button" id="copyBtn" type="button">Copy email</button>
+      <p id="copyMsg" class="note" role="status"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Made by Koem Chantrea with HTML, CSS and JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
